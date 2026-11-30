@@ -4,7 +4,7 @@ Small WebSocket echo path: microphone from the client is sent to the server and 
 
 ## Prerequisites
 
-- [uv](https://docs.astral.sh/uv/) and Python 3.12+
+- [uv](https://docs.astral.sh/uv/) and Python 3.15+
 - A working mic and speakers (the client uses [sounddevice](https://python-sounddevice.readthedocs.io/), which needs [PortAudio](https://www.portaudio.com/) on your system)
 
 ## Setup
